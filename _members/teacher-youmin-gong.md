@@ -1,7 +1,7 @@
 ---
 name: Youmin Gong 龚有敏
 image: images/member/youmingong.png
-role: ap
+role: Associate Professor
 alumni: false
 aliases:
   - Youmin Gong
