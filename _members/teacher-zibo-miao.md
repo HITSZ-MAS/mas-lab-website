@@ -2,7 +2,7 @@
 name: Zibo Miao 苗子博
 image: images/member/zibomiao.png
 role: aspr
-alumni: false
+alumni: true
 aliases:
   - Zibo Miao
   - Z Miao
